@@ -1,4 +1,4 @@
-FROM webhippie/golang:1.27-amd64@sha256:cf3668564d8d2eaa6888e45a8d29125ef90de862090a02fe2f1586985a6f4cda as build
+FROM webhippie/golang:1.27-amd64@sha256:95452efe53a5a6be846d0a25a77e3a3ad989cecde02974c12cf53a2fd577a90e as build
 
 ENV GITEA_PATH code.gitea.io/gitea
 ENV GITEA_REPO https://github.com/go-gitea/gitea.git
